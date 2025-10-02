@@ -1,0 +1,87 @@
+void main() {
+  
+  String temperatura = 'Baixa';
+  String pluja = 'Nul·la';
+
+  switch (temperatura) {
+    case 'Baixa':
+      {
+        switch (pluja) {
+          case 'Nul·la':
+            {
+              print('Clima fred i sec');
+            }
+            break;
+          case 'Regular':
+            {
+              print('Clima fred i amb pluges normals');
+            }
+            break;
+          case 'Abundosa':
+            {
+              print('Clima fred i plujós');
+            }
+            break;
+          default:
+            {
+              print('Règim de pluges no definit');
+            }
+        }
+      }
+      break;
+    case 'Mitja':
+      {
+        switch (pluja) {
+          case 'Nul·la':
+            {
+              print('Clima temperat i sec');
+            }
+            break;
+          case 'Regular':
+            {
+              print('Clima temperat i amb pluges normals');
+            }
+            break;
+          case 'Abundosa':
+            {
+              print('Clima temperat i plujós');
+            }
+            break;
+          default:
+            {
+              print('Règim de pluges no definit');
+            }
+        }
+      }
+      break;
+    case 'Alta':
+      {
+        switch (pluja) {
+          case 'Nul·la':
+            {
+              print('Clima calorós i sec');
+            }
+            break;
+          case 'Regular':
+            {
+              print('Clima calorós i amb pluges normals');
+            }
+            break;
+          case 'Abundosa':
+            {
+              print('Clima calorós i plujós');
+            }
+            break;
+          default:
+            {
+              print('Règim de pluges no definit');
+            }
+        }
+      }
+      break;
+    default:
+      {
+        print('Clima desconegut');
+      }
+  }
+}

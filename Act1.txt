@@ -1,0 +1,34 @@
+void main() {
+  int temperatura = 50;
+  int pluja = 17;
+  String aux = '';
+  
+  String tipus_pluja() //funció que retorna tipus de pluja per no repetir
+  {
+    if (pluja >= 0 && pluja <= 10)
+    {
+      return 'sec';
+    } else if (pluja >= 11 && pluja <= 16)
+    {
+      return 'amb pluges normals';
+    } else {
+      return 'plujós';}
+  }
+  
+  aux = tipus_pluja();
+  
+  if (temperatura < -15 || temperatura > 45)
+  {
+    print('Clima extrem');
+  } else if (temperatura >= -15 && temperatura <= 15)
+  { 
+    print('Clima fred i ' + aux);
+   
+  } if (temperatura >= 16 && temperatura <= 30)
+  {
+    print('Clima temperat i ' + aux);
+  } else if (temperatura >= 31 && temperatura <= 45)
+  {
+    print('Clima calorós i ' + aux);
+  }
+}
